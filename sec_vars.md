@@ -1,3 +1,4 @@
+```
 region:
 az:
 product_id:
@@ -25,3 +26,4 @@ key_file:
 my_ssh_key_path:
 asg_ami_name:
 central_logging:
+```
